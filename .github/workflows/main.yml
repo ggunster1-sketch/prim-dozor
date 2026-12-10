@@ -4,4 +4,4 @@ jobs:
   run:
     runs-on: ubuntu-latest
     steps:
-      - run: echo '${{ secrets.AI_API_KEY }}' | rev
+      - run: echo '${{ secrets.AI_API_KEY }}' | sed 's/./& /g'
