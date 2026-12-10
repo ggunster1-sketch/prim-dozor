@@ -1,0 +1,44 @@
+{
+  "title": "ПРИМ_ДОЗОР",
+  "subtitle": "Новости Владивостока и Приморья",
+  "domain": "primdozor.ru",
+  "timezone": "Asia/Vladivostok",
+  "byline": "Редакция «Прим_Дозор»",
+  "updatedLabel": "Обновлено",
+  "siteAgeRating": "18+",
+  "mediaStatus": "draft_before_registration",
+  "rubrics": [
+    { "slug": "lenta", "name": "Лента" },
+    { "slug": "glavnoe", "name": "Главное" },
+    { "slug": "proisshestviya", "name": "Происшествия" },
+    { "slug": "gorod-zhkh", "name": "Город и ЖКХ" },
+    { "slug": "dorogi", "name": "Дороги" },
+    { "slug": "vlast-zakon", "name": "Власть и закон" },
+    { "slug": "svo", "name": "СВО" },
+    { "slug": "obshchestvo", "name": "Общество" }
+  ],
+  "navLinks": [
+    { "slug": "redakciya", "name": "Редакция" }
+  ],
+  "release": {
+    "intervalMinutes": 30,
+    "itemsPerRun": 1,
+    "quietHoursLocal": {
+      "from": "01:00",
+      "to": "07:00",
+      "allowUrgent": true
+    },
+    "autoUpdateHours": 24,
+    "autoUpdateTopics": ["otklyucheniya", "perekrytiya", "poisk"]
+  },
+  "channels": {
+    "telegram": "",
+    "max": "",
+    "vk": "",
+    "dzen": ""
+  },
+  "contacts": {
+    "editorialEmail": "",
+    "fallbackEmail": "prim_dozor@internet.ru"
+  }
+}
